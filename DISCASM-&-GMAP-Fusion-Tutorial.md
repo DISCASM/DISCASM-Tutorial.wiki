@@ -10,4 +10,31 @@ These tools can be used separately or synergistically. In this tutorial, we show
 
 ## Tutorial Software requirements
 
-To 
+To complete the tutorial, you would need the following software tools installed.
+
+* [STAR aligner](https://github.com/alexdobin/STAR)
+* [GMAP v2017-11-15](http://research-pub.gene.com/gmap/src/gmap-gsnap-2017-11-15.tar.gz)
+* [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
+* [Trinity assembler](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
+* [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml)
+
+## Tutorial data requirements
+
+All tutorial data can be retrieved as the following archive:
+<https://github.com/DISCASM/DISCASM-Tutorial/archive/v0.0.1.tar.gz>
+
+You can download it like so:
+
+    %   wget https://github.com/DISCASM/DISCASM-Tutorial/archive/v0.0.1.tar.gz
+
+### Setting up tutorial data
+
+    %  tar xvf v0.0.1.tar.gz
+    %  cd DISCASM-Tutorial-0.0.1
+
+    # pull down the tutorial's centrifuge viral database:
+    %  wget "https://data.broadinstitute.org/Trinity/CTAT_TUTORIALS/centrifuge_VirusDB.tar.gz"
+    %  tar xvf centrifuge_VirusDB.tar.gz
+
+
+
