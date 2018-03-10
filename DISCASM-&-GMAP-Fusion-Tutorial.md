@@ -212,7 +212,7 @@ TCCTTTGCAGGGACATGGATGAAGCTGGAAACCATCAATCTCAGCAAACTAACACATG
 AACAGAAAACCAAACACCGCATGTTCTCACTCATAAGTGGGAGCTGAACAATGAGAAC
 ACATGGACACAGGGAGGGGAACATCACACACTGGGGCCTGTCGG
 ```
-Use the UCSC Blat utility to align the above and examine the alignment results in the context of the fusion transcript alignments results.  
+Use the UCSC Blat utility to align the above along with your fusion transcript sequence and examine the alignment results in the context of the fusion transcript alignments results.  
 
 How do the genomic breakpoints compare to the fusion-transcript breakpoints?  Why do they differ?
 
