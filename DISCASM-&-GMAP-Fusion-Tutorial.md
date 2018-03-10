@@ -121,7 +121,7 @@ Once the above completes, you should find the de novo assembled transcripts at:
 
 Take a look at the file:
 
-    head discasm/trinity_out_dir/Trinity.fasta
+    % head discasm/trinity_out_dir/Trinity.fasta
 .
 
 ```
@@ -136,5 +136,32 @@ TTGATTTGGCCTCATTCTGGCTGTCCCTGGTGCTGTCTTATCTCTTGAGAACTGGCTGTGTCTCCTGTTGAATTCCCTAT
 >TRINITY_DN12_c1_g3_i1 len=113 path=[0:0-112]
 AGTATGATGTATGCTTTGTGCTGTTCTTCCAGCAATATCTGTAGTATGATAAGCTATTTGTCTCCTTGTTTCTCTAAATAAATGTTCCCATACAGCTCTTCCTACTATATTAT
 ```
+
+### Mine the reconstructed transcripts for fusions using GMAP-fusion
+
+Discordantly-aligned reads are a signature for fusion transcripts.  See if we were able to assembly an fusion transcripts from the discordantly (or unmapped) reads by running GMAP-fusion on the reconstructed transcripts:
+
+    %  $GMAP_FUSION_HOME/GMAP-fusion \
+           -T discasm/trinity_out_dir/Trinity.fasta \
+           --left_fq HCC1395-miniplus_1.fastq.gz \
+           --right_fq HCC1395-miniplus_2.fastq.gz \
+           --genome_lib_dir ctat_genome_lib_build_dir/ \
+           --output gmapf 
+
+       # takes a couple seconds
+
+The fusion predictions will be found as file 'gmapf/GMAP-fusion.final'.
+
+Examine the fusion predictions. Do you find any?
+
+    %  cat gmapf/GMAP-fusion.final
+
+.
+
+```
+#fusion_name	J	S	trans_acc	trans_brkpt	geneA	chrA	coordA	geneB	chrB	coordB	junction_type
+PLA2R1--RBMS1	199	41	TRINITY_DN20_c0_g6_i7	272-271	PLA2R1	chr2	272580	RBMS1	chr2	599999	ONLY_REF_SPLICE
+```
+
 
 
