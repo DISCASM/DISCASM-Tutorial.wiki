@@ -160,8 +160,20 @@ Examine the fusion predictions. Do you find any?
 
 ```
 #fusion_name	J	S	trans_acc	trans_brkpt	geneA	chrA	coordA	geneB	chrB	coordB	junction_type
-PLA2R1--RBMS1	199	41	TRINITY_DN20_c0_g6_i7	272-271	PLA2R1	chr2	272580	RBMS1	chr2	599999	ONLY_REF_SPLICE
+PLA2R1--RBMS1	199	41	TRINITY_something...	272-271	PLA2R1	chr2	272580	RBMS1	chr2	599999	ONLY_REF_SPLICE
 ```
+
+
+### Exploring fusions using the UCSC Genome Browser
+
+From the 'discasm/trinity_out_dir/Trinity.fasta' file, locate the fasta-formatted sequence for the transcript predicted as a fusion. (Try using 'less' unix utility and searching for the entry).
+
+>if you can't easily locate yours, [here's mine](fusion_transcript_example)
+
+
+
+
+
 
 
 
