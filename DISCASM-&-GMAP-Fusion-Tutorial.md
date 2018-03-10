@@ -170,6 +170,14 @@ From the 'discasm/trinity_out_dir/Trinity.fasta' file, locate the fasta-formatte
 
 >if you can't easily locate yours, [here's mine](fusion_transcript_example)
 
+Visit the [UCSC Genome Browser](http://genome.ucsc.edu/cgi-bin/hgTracks?db=hg38).  
+
+From the menu, go to 'Tools'->'Blat'
+
+<img src="images/blat_search.png" />
+
+Paste your fusion transcript into the form field and submit.
+
 
 
 
