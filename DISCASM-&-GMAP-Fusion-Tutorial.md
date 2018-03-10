@@ -57,7 +57,9 @@ For the tutorial steps below, let's create handy environmental variables to refe
     export GMAP_FUSION_HOME=/path/to/base/dir/of/GMAP-fusion_dir 
     export DISCASM_HOME=/path/to/base/dir/of/DISCASM_dir
 
-we'll refer to $GMAP_FUSION_HOME and $DISCASM_HOME and use these variables directly below, which saves us from having to type out the full paths each time.
+>If you don't already have TRINITY_HOME set as an environmental variable, do the same as above.
+
+We'll refer to $GMAP_FUSION_HOME and $DISCASM_HOME and use these variables directly below, which saves us from having to type out the full paths each time.
 
 ### Prep the genome for use with Trinity CTAT
 
