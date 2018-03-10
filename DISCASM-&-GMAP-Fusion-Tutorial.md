@@ -216,9 +216,31 @@ Use the UCSC Blat utility to align the above and examine the alignment results i
 
 How do the genomic breakpoints compare to the fusion-transcript breakpoints?  Why do they differ?
 
+## Detection of foreign transcripts (eg. oncoviruses)
 
+Search the de novo reconstructed transcripts for evidence of viruses using the Centrifuge software along with the database of viral sequences provided.
 
+    % centrifuge -x centrifuge_VirusDB/abv -f \
+                 -U discasm/trinity_out_dir/Trinity.fasta \
+                  > centrifuge.matches.txt
 
+The above will identify transcripts with sequence matches to known viruses, with the matches provided in the 'centrifuge.matches.txt' file, and summarizes the findings in a file 'centrifuge_report.tsv'.
 
+Examine the 'centrifuge_report.tsv' file.  Were there any matches?
+
+    % cat centrifuge_report.tsv 
+
+```
+name	taxID	taxRank	genomeSize	numReads	numUniqueReads	abundance
+Bos taurus polyomavirus 1	1891754	species	4697	11	11	1
+```
+
+Remember, this was a cancer cell line RNA-Seq data set.  Why might we find the above polyomavirus in such a sample?  (Try using Google and see what you find)
+
+## Concluding remarks
+
+Congratulations on finishing the DISCASM / GMAP-fusion tutorial! This was, of course, a fairly contrived example of how one might use these tools to explore the somewhat 'dark matter of the cancer transcriptome'. The data sets used here were small enough to be run through on a basic laptop computer in a short amount of time.  Running the above system on larger cancer data sets is far more time consuming and computationally challenging, but highly rewarding with respect to biological discoveries.
+
+Be sure to visit our [Trinity CTAT site](https://github.com/NCIP/Trinity_CTAT/wiki) and subscribe to our [Trinity CTAT Google forum](https://groups.google.com/forum/#!forum/trinity_ctat_users) to stay apprised of our latest developments and announcements.
 
 
