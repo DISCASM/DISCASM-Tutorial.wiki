@@ -178,6 +178,10 @@ From the menu, go to 'Tools'->'Blat'
 
 Paste your fusion transcript into the form field and submit.
 
+You should find the following results similar to this:
+
+<img src="images/blat_search_results.png" />
+
 
 
 
