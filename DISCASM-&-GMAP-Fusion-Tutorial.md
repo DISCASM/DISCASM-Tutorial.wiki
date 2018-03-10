@@ -102,3 +102,13 @@ We'll use both of these files when running DISCASM below.
 
 ### De novo assemble discordant and genome-unmapped reads using DISCASM
 
+Assemble the discordantly-aligned and genome-unmapped reads using DISCASM with the Trinity assembler, leveraging the outputs from STAR above like so:
+
+    % $DISCASM_HOME/DISCASM --chimeric_junctions Chimeric.out.junction \
+                            --aligned_bam Aligned.out.bam \
+                            --denovo_assembler Trinity \
+                            --left_fq HCC1395-miniplus_1.fastq.gz \
+                            --right_fq HCC1395-miniplus_2.fastq.gz \
+                            --out_dir discasm
+
+
